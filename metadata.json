@@ -1,0 +1,8 @@
+{
+  "name": "Webapp Strategica",
+  "description": "Piattaforma di vendita per Webapp commerciali essenziali dedicate a microimprese italiane. Focus su conversioni WhatsApp e semplicità.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
